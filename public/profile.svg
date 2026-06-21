@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0f172a" rx="64" />
+  <g transform="translate(256,192)">
+    <circle cx="256" cy="192" r="160" fill="url(#g)" opacity="0.95" />
+    <rect x="64" y="384" width="384" height="248" rx="24" fill="#071029" stroke="#1f2937" />
+    <text x="256" y="680" font-size="36" text-anchor="middle" fill="#cbd5e1" font-family="Inter, Arial">Mohit Tajane</text>
+  </g>
+</svg>
